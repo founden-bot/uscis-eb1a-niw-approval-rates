@@ -1,0 +1,97 @@
+category,description,fiscal_year,quarter,period,received,approved,denied,pending_at_end,approval_rate
+EB-1A,Extraordinary ability,2024,1,October to December 2023,4704,2928,1067,8088,73.3
+EB-1A,Extraordinary ability,2024,2,January to March 2024,5364,3112,1263,8992,71.1
+EB-1A,Extraordinary ability,2024,3,April to June 2024,4331,2857,1225,9210,70.0
+EB-1A,Extraordinary ability,2024,4,July to September 2024,5767,3334,1148,10586,74.4
+EB-1B,Outstanding professor or researcher,2024,1,October to December 2023,1399,1227,30,1158,97.6
+EB-1B,Outstanding professor or researcher,2024,2,January to March 2024,1546,1170,29,1523,97.6
+EB-1B,Outstanding professor or researcher,2024,3,April to June 2024,1190,1090,23,1605,97.9
+EB-1B,Outstanding professor or researcher,2024,4,July to September 2024,1308,1119,13,1807,98.9
+EB-1C,Multinational executive or manager,2024,1,October to December 2023,3575,3374,136,5750,96.1
+EB-1C,Multinational executive or manager,2024,2,January to March 2024,4595,3944,161,6274,96.1
+EB-1C,Multinational executive or manager,2024,3,April to June 2024,3343,3680,127,5862,96.7
+EB-1C,Multinational executive or manager,2024,4,July to September 2024,4044,3506,148,6342,95.9
+EB-2,Professional with an advanced degree,2024,1,October to December 2023,13341,10924,333,11577,97.0
+EB-2,Professional with an advanced degree,2024,2,January to March 2024,12397,11844,691,12108,94.5
+EB-2,Professional with an advanced degree,2024,3,April to June 2024,13602,12409,321,13418,97.5
+EB-2,Professional with an advanced degree,2024,4,July to September 2024,11080,11489,364,13199,96.9
+NIW,National interest waiver,2024,1,October to December 2023,14264,7996,2423,22756,76.7
+NIW,National interest waiver,2024,2,January to March 2024,16437,8052,2572,28694,75.8
+NIW,National interest waiver,2024,3,April to June 2024,14235,6082,2834,34118,68.2
+NIW,National interest waiver,2024,4,July to September 2024,18613,5396,3427,44093,61.2
+EB-3 skilled,Skilled worker,2024,1,October to December 2023,7846,4945,116,9116,97.7
+EB-3 skilled,Skilled worker,2024,2,January to March 2024,9354,6264,196,12161,97.0
+EB-3 skilled,Skilled worker,2024,3,April to June 2024,8910,4851,108,16278,97.8
+EB-3 skilled,Skilled worker,2024,4,July to September 2024,6782,4594,138,18633,97.1
+EB-3 professional,Professional with a bachelor's degree,2024,1,October to December 2023,6610,4938,92,5243,98.2
+EB-3 professional,Professional with a bachelor's degree,2024,2,January to March 2024,7416,5856,178,6771,97.1
+EB-3 professional,Professional with a bachelor's degree,2024,3,April to June 2024,5723,6389,107,6109,98.4
+EB-3 professional,Professional with a bachelor's degree,2024,4,July to September 2024,4729,5588,103,5421,98.2
+EB-3 other,Unskilled worker,2024,1,October to December 2023,3851,2364,123,7361,95.1
+EB-3 other,Unskilled worker,2024,2,January to March 2024,4277,2312,179,9283,92.8
+EB-3 other,Unskilled worker,2024,3,April to June 2024,3153,2250,106,10397,95.5
+EB-3 other,Unskilled worker,2024,4,July to September 2024,4512,3222,180,12125,94.7
+EB-1A,Extraordinary ability,2025,1,October to December 2024,7370,3227,1091,13526,74.7
+EB-1A,Extraordinary ability,2025,2,January to March 2025,7277,3402,1276,16093,72.7
+EB-1A,Extraordinary ability,2025,3,April to June 2025,7471,3508,1765,18081,66.5
+EB-1A,Extraordinary ability,2025,4,July to September 2025,7464,2331,2033,21157,53.4
+EB-1B,Outstanding professor or researcher,2025,1,October to December 2024,1513,1335,19,1973,98.6
+EB-1B,Outstanding professor or researcher,2025,2,January to March 2025,1423,1330,30,2038,97.8
+EB-1B,Outstanding professor or researcher,2025,3,April to June 2025,1338,1153,33,2170,97.2
+EB-1B,Outstanding professor or researcher,2025,4,July to September 2025,1354,1324,34,2143,97.5
+EB-1C,Multinational executive or manager,2025,1,October to December 2024,4610,2863,84,7987,97.1
+EB-1C,Multinational executive or manager,2025,2,January to March 2025,4062,3021,94,8993,97.0
+EB-1C,Multinational executive or manager,2025,3,April to June 2025,3731,2626,64,10024,97.6
+EB-1C,Multinational executive or manager,2025,4,July to September 2025,3731,2430,87,11285,96.5
+EB-2,Professional with an advanced degree,2025,1,October to December 2024,8296,9686,156,11559,98.4
+EB-2,Professional with an advanced degree,2025,2,January to March 2025,11091,11084,72,11653,99.4
+EB-2,Professional with an advanced degree,2025,3,April to June 2025,13672,12087,215,13240,98.3
+EB-2,Professional with an advanced degree,2025,4,July to September 2025,16862,19938,684,10183,96.7
+NIW,National interest waiver,2025,1,October to December 2024,20141,4683,2790,56611,62.7
+NIW,National interest waiver,2025,2,January to March 2025,17610,6591,3206,64475,67.3
+NIW,National interest waiver,2025,3,April to June 2025,14542,5290,4511,68821,54.0
+NIW,National interest waiver,2025,4,July to September 2025,13983,2968,5356,74392,35.7
+EB-3 skilled,Skilled worker,2025,1,October to December 2024,6878,3502,90,21799,97.5
+EB-3 skilled,Skilled worker,2025,2,January to March 2025,7429,3123,76,26106,97.6
+EB-3 skilled,Skilled worker,2025,3,April to June 2025,9110,3264,83,31922,97.5
+EB-3 skilled,Skilled worker,2025,4,July to September 2025,7027,5166,217,33865,96.0
+EB-3 professional,Professional with a bachelor's degree,2025,1,October to December 2024,4137,4419,75,4998,98.3
+EB-3 professional,Professional with a bachelor's degree,2025,2,January to March 2025,4604,4517,87,5085,98.1
+EB-3 professional,Professional with a bachelor's degree,2025,3,April to June 2025,6137,4575,96,6654,97.9
+EB-3 professional,Professional with a bachelor's degree,2025,4,July to September 2025,7614,8516,193,5765,97.8
+EB-3 other,Unskilled worker,2025,1,October to December 2024,4997,3052,57,13607,98.2
+EB-3 other,Unskilled worker,2025,2,January to March 2025,4521,3243,59,14884,98.2
+EB-3 other,Unskilled worker,2025,3,April to June 2025,6191,2177,78,18935,96.5
+EB-3 other,Unskilled worker,2025,4,July to September 2025,8657,6209,106,21649,98.3
+EB-1A,Extraordinary ability,2026,1,October to December 2025,7813,2161,2387,24830,47.5
+EB-1A,Extraordinary ability,2026,2,January to March 2026,6645,1716,2384,27164,41.9
+EB-1A,Extraordinary ability,2026,3,April to June 2026,6042,1340,2815,28903,32.3
+EB-1A,Extraordinary ability,2026,4,July to September 2026,5411,1217,3183,29770,27.7
+EB-1B,Outstanding professor or researcher,2026,1,October to December 2025,1509,1327,72,2265,94.9
+EB-1B,Outstanding professor or researcher,2026,2,January to March 2026,1334,1538,103,1944,93.7
+EB-1B,Outstanding professor or researcher,2026,3,April to June 2026,1328,1402,106,1719,93.0
+EB-1B,Outstanding professor or researcher,2026,4,July to September 2026,1375,1464,94,1515,94.0
+EB-1C,Multinational executive or manager,2026,1,October to December 2025,3787,2428,75,12638,97.0
+EB-1C,Multinational executive or manager,2026,2,January to March 2026,3648,3331,104,12848,97.0
+EB-1C,Multinational executive or manager,2026,3,April to June 2026,3555,3651,95,12659,97.5
+EB-1C,Multinational executive or manager,2026,4,July to September 2026,3628,3085,140,13023,95.7
+EB-2,Professional with an advanced degree,2026,1,October to December 2025,10954,15724,242,5190,98.5
+EB-2,Professional with an advanced degree,2026,2,January to March 2026,10921,10901,692,5253,94.0
+EB-2,Professional with an advanced degree,2026,3,April to June 2026,15493,12102,321,8672,97.4
+EB-2,Professional with an advanced degree,2026,4,July to September 2026,21525,15902,312,14194,98.1
+NIW,National interest waiver,2026,1,October to December 2025,13885,2358,3199,83220,42.4
+NIW,National interest waiver,2026,2,January to March 2026,12651,3028,3280,89594,48.0
+NIW,National interest waiver,2026,3,April to June 2026,13847,3819,3103,96595,55.2
+NIW,National interest waiver,2026,4,July to September 2026,13693,3714,4727,101854,44.0
+EB-3 skilled,Skilled worker,2026,1,October to December 2025,7315,4965,166,36063,96.8
+EB-3 skilled,Skilled worker,2026,2,January to March 2026,5659,5955,211,35808,96.6
+EB-3 skilled,Skilled worker,2026,3,April to June 2026,9550,5619,190,39659,96.7
+EB-3 skilled,Skilled worker,2026,4,July to September 2026,7693,5292,262,41983,95.3
+EB-3 professional,Professional with a bachelor's degree,2026,1,October to December 2025,6554,8125,138,3930,98.3
+EB-3 professional,Professional with a bachelor's degree,2026,2,January to March 2026,5840,5917,188,3849,96.9
+EB-3 professional,Professional with a bachelor's degree,2026,3,April to June 2026,8212,5823,124,6265,97.9
+EB-3 professional,Professional with a bachelor's degree,2026,4,July to September 2026,11482,7890,170,9843,97.9
+EB-3 other,Unskilled worker,2026,1,October to December 2025,7554,10440,115,18591,98.9
+EB-3 other,Unskilled worker,2026,2,January to March 2026,4450,14802,236,8200,98.4
+EB-3 other,Unskilled worker,2026,3,April to June 2026,4965,4071,289,9072,93.4
+EB-3 other,Unskilled worker,2026,4,July to September 2026,7141,4619,204,11599,95.8
