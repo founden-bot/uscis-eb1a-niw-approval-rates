@@ -79,4 +79,8 @@ The five workbooks from uscis.gov are in [sources](sources), unchanged. The scri
 - [How the 2026 appeals ended](https://frontierresearch.co/eb1a-niw-citations/appeal-success-rate), counted from every decision of the appeals office
 - [Petition letter templates and the 2026 appeal decisions as data](https://github.com/founden-bot/eb1a-niw-petition-template)
 
+## Cite as
+
+Frontier (2026). USCIS approval rates by quarter: EB-1A, EB-2 NIW, EB-1B and O visas, with H-1B and L-1 requests for evidence (October 2023 to September 2026). Zenodo. https://doi.org/10.5281/zenodo.25618157
+
 Kept by [Frontier](https://frontierresearch.co), which reads citation records for researchers. Not affiliated with USCIS, and not legal advice. The counts are public data of the US government. Our files and the script are free to use under CC0. Found a wrong number? Open an issue.
